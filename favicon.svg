@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Frontispiece">
+  <rect width="64" height="64" rx="12" fill="#7a2e2a"/>
+  <path d="M14 14h16c4 0 7 2 9 5 2-3 5-5 9-5h2v34h-2c-4 0-7 1-9 4-2-3-5-4-9-4H14z" fill="#f6f1e7"/>
+  <path d="M39 19v33" stroke="#7a2e2a" stroke-width="2"/>
+  <path d="M19 22h14M19 29h14M19 36h10" stroke="#7a2e2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M45 22v4M45 31v4" stroke="#7a2e2a" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+</svg>
