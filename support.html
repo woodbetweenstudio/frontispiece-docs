@@ -6,9 +6,22 @@
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="site"><a class="brand" href="index.html"><img src="favicon.svg" alt="" width="32" height="32">Frontispiece</a>
 <nav aria-label="Main"><ul><li><a href="index.html">Documentation</a></li><li><a href="support.html" aria-current="page">Support</a></li></ul></nav></header><div class="layout" style="grid-template-columns:1fr"><main id="main"><h1>Support</h1>
-<p>Email us and a person will reply, usually within two business days.</p>
-<p><a class="button" href="mailto:woodbetweenstudio@mail.grokbot.com?subject=Frontispiece%20support&amp;body=Store%20URL%3A%0ATheme%20version%3A%201.0.0%0AWhat%20happened%3A%0AWhat%20you%20expected%3A">Email support</a></p>
-<p>Our address is <a href="mailto:woodbetweenstudio@mail.grokbot.com">woodbetweenstudio@mail.grokbot.com</a>.</p>
+<p>Fill in the form and a person will reply, usually within two business days. You get an automatic email straight away to confirm we received your message.</p>
+<form class="support-form" action="https://formsubmit.co/0aed8907db456505192d6971e7471f2e" method="POST" enctype="multipart/form-data">
+<p><label for="f-name">Your name</label><br><input id="f-name" name="name" type="text" required autocomplete="name"></p>
+<p><label for="f-email">Email address</label><br><input id="f-email" name="email" type="email" required autocomplete="email"></p>
+<p><label for="f-store">Store URL</label><br><input id="f-store" name="store_url" type="url" required placeholder="https://storename.myshopify.com" aria-describedby="f-store-hint"><br><small id="f-store-hint">For example, https://storename.myshopify.com</small></p>
+<p><label for="f-theme">Theme</label><br><input id="f-theme" name="theme" type="text" value="Frontispiece 1.0.1" readonly></p>
+<p><label for="f-problem">Describe the problem</label><br><textarea id="f-problem" name="problem" rows="7" required></textarea></p>
+<p><label for="f-file">Screenshot or file (optional, up to 10 MB in total)</label><br><input id="f-file" name="attachment" type="file" accept="image/*,.pdf,.txt"></p>
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<input type="hidden" name="_subject" value="Frontispiece support request">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://woodbetweenstudio.github.io/frontispiece-docs/thanks.html">
+<input type="hidden" name="_autoresponse" value="Thanks for contacting Wood Between Studio about the Frontispiece theme. We received your message and a person will reply within two business days (Monday to Friday, US Central time). You can reply to this email to add details. A copy of what you sent is below.">
+<p><button class="button" type="submit">Send message</button></p>
+</form>
+<p>Prefer email? Write to <a href="mailto:woodbetweenstudio@mail.grokbot.com">woodbetweenstudio@mail.grokbot.com</a>.</p>
 <h2>What to include</h2>
 <ul><li>Your store URL and, if you want us to look, a preview link (Online Store, Themes, Actions, Share preview).</li><li>What you did, what you expected and what happened.</li><li>A screenshot if you can.</li></ul>
 <h2>Before you write</h2>
